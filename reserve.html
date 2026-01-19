@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="bg">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Резервации - ПловдивТравел</title>
+    <link rel="icon" type="image/png" href="images/PTlogo2.png">
+    <link rel="stylesheet" href="styleMain.css">
+    <link rel="stylesheet" href="styleAttraction.css">
+</head>
+<body>
+    <!-- Хедър (същият като на другите страници) -->
+    <header>
+        <div class="container header-container">
+            <a href="index.html
+            ">
+                <img src="images/PTlogo2.png" class="header-logo" alt="">
+            </a>
+            <a href="#home" class="logo">Пловдив<span>Травел</span></a>
+            <!-- Мобилно меню toggle -->
+            <input type="checkbox" id="mobile-menu-toggle" style="display: none;">
+            <label for="mobile-menu-toggle" class="mobile-menu-label">
+                ☰
+            </label>
+
+            <button class="theme-toggle" id="themeToggle" aria-label="Промяна на темата">
+            <span class="theme-icon">🌙</span>
+            <span class="theme-text">Тъмна тема</span>
+        </button>
+            <nav>
+                <ul>
+                    <li><a href="index.html">Начало</a></li>
+                    <li class="dropdown">
+                    <a href="#sights" class="dropdown-toggle">Забележителности</a>
+                    <ul class="dropdown-menu">
+                        <li><a href="place1.html">Караджов камък</a></li>
+                        <li><a href="place2.html">Бачковски манастир</a></li>
+                        <li><a href="place3.html">Белинташ</a></li>
+                        <li><a href="place4.html">Античен театър</a></li>
+                        <li><a href="place5.html">Асенова крепост</a></li>
+                    </ul>
+                </li>
+                <li><a href="reserve.html">Резервации</a></li>
+                    <li><a href="about.html">За нас</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+    <!-- Херо секция -->
+    <section class="reservation-hero">
+        <div class="container">
+            <h1>Форма за резервация</h1>
+            <p>Попълнете формата по-долу - данните ще се запишат директно в нашата база</p>
+        </div>
+    </section>
+    <!-- Google Form Container -->
+    <div class="container">
+        <div class="google-form-container">
+            <div class="form-container-header">
+                <h2>Направете своята резервация</h2>
+                <p>Всички данни се записват автоматично в Google Sheets. Няма нужда от регистрация!</p>
+            </div>
+            <div class="form-instructions">
+                <ul>
+                    <li><span class="icon-check">✓</span> Безплатна отмяна до 24ч</li>
+                    <li><span class="icon-check">✓</span> Професионален гид включен</li>
+                    <li><span class="icon-check">✓</span> Бързо потвърждение</li>
+                </ul>
+            </div>
+            <div class="google-form-wrapper">
+                <!-- ЗАМЕНИ С GOOGLE FORM IFRAME КОДА -->
+                <iframe src="https://docs.google.com/forms/d/e/1FAIpQLSeyF7ghj1nxJMQ8RZ91kvwAqcGaZhvHXWW15Sn7o3dxgckl0g/viewform?embedded=true" width="640" height="941" frameborder="0" marginheight="0" marginwidth="0">Зарежда се…</iframe>
+            </div>
+            <div class="form-after-info">
+                <h3 style="color: #333; margin-bottom: 25px; font-size: 1.6rem;">Нужна помощ?</h3>
+                
+                <div class="contact-info-grid">
+                    <div class="contact-card">
+                        <div class="icon">📱</div>
+                        <h4>Телефон</h4>
+                        <p>+359 888 13 33 37</p>
+                        <p style="font-size: 0.9rem; color: #888; margin-top: 5px;">Работно време: 9:00 - 18:00</p>
+                    </div>
+                    
+                    <div class="contact-card">
+                        <div class="icon">✉️</div>
+                        <h4>Имейл</h4>
+                        <p>info@plovdivTravel.bg</p>
+                        <p style="font-size: 0.9rem; color: #888; margin-top: 5px;">Отговаряме в рамките на 2 часа</p>
+                    </div>
+                    
+                    <div class="contact-card">
+                        <div class="icon">💬</div>
+                        <h4>Чат поддръжка</h4>
+                        <p>Отговор на живо</p>
+                        <p style="font-size: 0.9rem; color: #888; margin-top: 5px;">Достъпно в работно време</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    <!-- Футър -->
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-logo">Пловдив<span>Травел</span></div>
+                <p>Развеждаме ви из света без пари</p>
+                <div class="footer-nav">
+                    |<a href="index.html">Начало</a> |
+                    <li class="dropdown">
+                    <a href="#sights" class="dropdown-toggle">Забележителности</a>
+                    <ul class="dropdown-menu">
+                        <li><a href="place1.html">Караджов камък</a></li>
+                        <li><a href="place2.html">Бачковски манастир</a></li>
+                        <li><a href="place3.html">Белинташ</a></li>
+                        <li><a href="place4.html">Античен театър</a></li>
+                        <li><a href="place5.html">Асенова крепост</a></li>
+                    </ul>
+                </li> |
+                <a href="reserve.html">Резервации</a>
+                    <a href="about.html">За нас</a> |
+                </div>
+                <div class="copyright">
+                    &copy; 2025 ПловдивТравел. Всички права запазени.
+                </div>
+            </div>
+        </div>
+    </footer>
+    <script src="theme.js"></script>
+</body>
+</html>

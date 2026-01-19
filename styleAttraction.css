@@ -1,0 +1,312 @@
+/* Стилове за страниците със забележителности */
+
+/* Герой секция за всяка забележителност */
+.attraction-hero {
+    height: 70vh;
+    background-image: linear-gradient(rgba(0, 0, 0, 0.7), rgba(0, 0, 0, 0.5)), 
+                      url('https://upload.wikimedia.org/wikipedia/commons/c/ca/Karadzhov_kamik.jpg');
+    background-size: cover;
+    background-position: center;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    color: white;
+    animation: fadeIn 1.5s ease-out;
+    margin-top: 80px;
+}
+
+.attraction-hero h1 {
+    font-size: 3.5rem;
+    margin-bottom: 20px;
+    text-shadow: 2px 2px 8px rgba(0, 0, 0, 0.7);
+}
+
+.attraction-hero p {
+    font-size: 1.5rem;
+    opacity: 0.9;
+}
+
+/* Основна секция */
+.attraction-section {
+    padding: 80px 0;
+    background-color: #f9f9f9;
+}
+
+.attraction-section .container {
+    animation: fadeInUp 1s ease-out 0.3s forwards;
+    opacity: 0;
+}
+
+@keyframes fadeInUp {
+    from {
+        opacity: 0;
+        transform: translateY(30px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* Галерия */
+.gallery-section {
+    margin: 80px 0;
+}
+
+.gallery-section .section-title {
+    text-align: center;
+    margin-bottom: 50px;
+    font-size: 2.2rem;
+    color: #333;
+    position: relative;
+}
+
+.gallery-section .section-title::after {
+    content: '';
+    position: absolute;
+    bottom: -10px;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 80px;
+    height: 3px;
+    background-color: #4a9eff;
+}
+
+.gallery-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 30px;
+    margin-top: 40px;
+}
+
+.gallery-item {
+    background: white;
+    border-radius: 10px;
+    overflow: hidden;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+    transition: transform 0.3s, box-shadow 0.3s;
+    opacity: 0;
+    animation: slideInUp 0.8s ease-out forwards;
+}
+
+.gallery-item:nth-child(1) { animation-delay: 0.3s; }
+.gallery-item:nth-child(2) { animation-delay: 0.6s; }
+.gallery-item:nth-child(3) { animation-delay: 0.9s; }
+
+.gallery-item:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 20px 40px rgba(0, 0, 0, 0.15);
+}
+
+.gallery-item img {
+    width: 100%;
+    height: 250px;
+    object-fit: cover;
+    transition: transform 0.5s;
+}
+
+.gallery-item:hover img {
+    transform: scale(1.05);
+}
+
+.gallery-item p {
+    padding: 20px;
+    text-align: center;
+    color: #555;
+    font-size: 1rem;
+}
+
+/* Информационни карти */
+.info-section {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 30px;
+    margin: 60px 0;
+}
+
+.info-card {
+    background: white;
+    padding: 30px;
+    border-radius: 10px;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.08);
+    transition: transform 0.3s;
+    opacity: 0;
+    animation: slideInUp 0.8s ease-out forwards;
+}
+
+.info-card:nth-child(1) { animation-delay: 0.4s; }
+.info-card:nth-child(2) { animation-delay: 0.7s; }
+.info-card:nth-child(3) { animation-delay: 1s; }
+
+.info-card:hover {
+    transform: translateY(-5px);
+}
+
+.info-card h3 {
+    color: #333;
+    margin-bottom: 15px;
+    font-size: 1.4rem;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.info-card p {
+    color: #666;
+    line-height: 1.6;
+    margin-bottom: 10px;
+}
+
+/* Подробна информация */
+.detailed-info {
+    margin-top: 80px;
+    padding: 40px;
+    background: white;
+    border-radius: 15px;
+    box-shadow: 0 15px 35px rgba(0, 0, 0, 0.1);
+    opacity: 0;
+    animation: fadeIn 1s ease-out 1.2s forwards;
+}
+
+.detailed-info h2 {
+    text-align: center;
+    color: #333;
+    margin-bottom: 40px;
+    font-size: 2.2rem;
+    position: relative;
+}
+
+.detailed-info h2::after {
+    content: '';
+    position: absolute;
+    bottom: -10px;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 100px;
+    height: 3px;
+    background-color: #4a9eff;
+}
+
+.detailed-info h3 {
+    color: #444;
+    margin: 25px 0 15px;
+    font-size: 1.5rem;
+}
+
+.detailed-info ul {
+    list-style-type: none;
+    padding-left: 20px;
+}
+
+.detailed-info li {
+    padding: 8px 0;
+    color: #555;
+    position: relative;
+    padding-left: 25px;
+}
+
+.detailed-info li::before {
+    content: '✓';
+    position: absolute;
+    left: 0;
+    color: #4a9eff;
+    font-weight: bold;
+}
+
+.image-caption {
+    text-align: center;
+    font-style: italic;
+    color: #777;
+    margin-top: 10px;
+    font-size: 0.9rem;
+}
+
+/* Футър за страниците със забележителности */
+.footer-nav {
+    margin: 20px 0;
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    flex-wrap: wrap;
+    position: relative;
+}
+
+.footer-nav a {
+    color: #aaa;
+    text-decoration: none;
+    transition: color 0.3s;
+}
+
+.footer-nav a:hover {
+    color: #4a9eff;
+}
+
+/* Анимации */
+@keyframes slideInUp {
+    from {
+        opacity: 0;
+        transform: translateY(50px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* Адаптивен дизайн */
+@media (max-width: 768px) {
+    .attraction-hero {
+        height: 50vh;
+        margin-top: 70px;
+    }
+    
+    .attraction-hero h1 {
+        font-size: 2.5rem;
+    }
+    
+    .attraction-hero p {
+        font-size: 1.2rem;
+    }
+    
+    .gallery-grid {
+        grid-template-columns: 1fr;
+    }
+    
+    .info-section {
+        grid-template-columns: 1fr;
+    }
+    
+    .detailed-info {
+        padding: 20px;
+    }
+    
+    .footer-nav {
+        flex-direction: column;
+        align-items: center;
+        gap: 10px;
+    }
+}
+
+/* Специфични фонове за всяка забележителност */
+#bachkovski-monastery .attraction-hero {
+    background-image: linear-gradient(rgba(0, 0, 0, 0.7), rgba(0, 0, 0, 0.5)), 
+                      url('https://www.visitplovdiv.com//sites/default/files/bach-3.jpg');
+}
+
+#belintash .attraction-hero {
+    background-image: linear-gradient(rgba(0, 0, 0, 0.7), rgba(0, 0, 0, 0.5)), 
+                      url('https://portal12.bg/images/2/1cf0ef5a6050e315b1577ec7dc671b11/Belintash-zalez-17074.jpg');
+}
+
+#ancient-theater .attraction-hero {
+    background-image: linear-gradient(rgba(0, 0, 0, 0.7), rgba(0, 0, 0, 0.5)), 
+                      url('https://www.visitplovdiv.com//sites/default/files/AncienTheatreinPlovdiv.jpg');
+}
+
+#asenova-fortress .attraction-hero {
+    background-image: linear-gradient(rgba(0, 0, 0, 0.7), rgba(0, 0, 0, 0.5)), 
+                      url('https://hoteloldtimes.com/wp-content/uploads/2017/06/as-3-1024x768.jpg');
+}
+
+

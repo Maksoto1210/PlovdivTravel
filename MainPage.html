@@ -1,0 +1,222 @@
+<!DOCTYPE html>
+<html lang="bg">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Main Page</title>
+    <link rel="icon" type="image/png" href="images/PTlogo2.png">
+    <link rel="stylesheet" href="styleAttraction.css">
+    <link rel="stylesheet" href="styleMain.css">
+</head>
+<body >
+    <!-- Хедър с навигация -->
+    <header>
+        
+        <div class="container header-container">
+            <a href="MainPage.html">
+                <img src="images/PTlogo2.png" class="header-logo" alt="">
+            </a>
+            <a href="#home" class="logo">Пловдив<span>Травел</span></a>
+            <!-- Мобилно меню toggle -->
+            <input type="checkbox" id="mobile-menu-toggle" style="display: none;">
+            <label for="mobile-menu-toggle" class="mobile-menu-label">
+                ☰
+            </label>
+            <button class="theme-toggle" id="themeToggle" aria-label="Промяна на темата">
+            <span class="theme-icon">🌙</span>
+            <span class="theme-text">Тъмна тема</span>
+        </button>
+            <nav>
+                <ul>
+                    <li><a href="#home">Начало</a></li>
+                    <li class="dropdown">
+                    <a href="#sights" class="dropdown-toggle">Забележителности</a>
+                    <ul class="dropdown-menu">
+                        <li><a href="place1.html">Караджов камък</a></li>
+                        <li><a href="place2.html">Бачковски манастир</a></li>
+                        <li><a href="place3.html">Белинташ</a></li>
+                        <li><a href="place4.html">Античен театър</a></li>
+                        <li><a href="place5.html">Асенова крепост</a></li>
+                    </ul>
+                </li>
+                <li><a href="reserve.html">Резервации</a></li>
+                    <li><a href="about.html">За нас</a></li>
+                </ul>
+            </nav>
+        </div>
+        
+    </header>
+    <!-- Навигация с точки за по-лесно навигиране -->
+    <div class="page-nav">
+
+        <a href="#home" title="Начало"></a>
+        <a href="#Sights" title="Забележителности"></a>
+        <a href="#about" title="За нас"></a>
+        <a href="#contact" title="Контакти"></a>
+    </div>
+    <!-- Основна секция с фоново изображение -->
+    <section class="hero" id="home">
+        <div class="hero-content">
+            <h1>Добре дошли в Пловдив</h1>
+            <p>Тук ще ви покажем едни от най-хубавите забележителности в най-стария град в Европа</p>
+            <a href="#sights" class="btn1">Разгледайте още</a>
+            <br>
+            <br>
+            <a href="https://www.youtube.com/watch?v=D7x6RCWuZHQ" class="btn1">Видео</a>
+        </div>
+    </section>
+    <!-- Секция с галерия -->
+<section class="section" id="sights">
+    <div class="container">
+        <div class="section-title">
+            <h2>Нашите забележителности</h2>
+        </div>
+        <!-- Забележителност 1 -->
+        <div class="content-wrapper">
+            <div class="image-container">
+                <a href="place1.html">
+                <img src="https://upload.wikimedia.org/wikipedia/commons/c/ca/Karadzhov_kamik.jpg" alt="Караджов камък">
+                </a>
+            </div>
+            <div class="text-container">
+                <h3>Караджов камък</h3>
+                <p>Караджов камък е едно от най-впечатляващите и мистични места в Родопите.</p>
+                <p>Намира се в близост до село Мостово, южно от Асеновград, и представлява масивно скално образувание, разположено на високо плато с внушителна гледка към околните планини.</p>
+                <a href="place1.html" class="btn">Научете повече</a>
+            </div>
+        </div>
+        <!-- Забележителност 2 -->
+        <div class="content-wrapper">
+            <div class="image-container">
+                <a href="place2.html">
+                <img src="https://www.visitplovdiv.com//sites/default/files/bach-3.jpg" alt="Бачковски манастир">
+                </a>
+            </div>
+            <div class="text-container">
+                <h3>Бачковски манастир „Успение Богородично"</h3>
+                <p>Бачковският манастир е един от най-значимите духовни и културни центрове в България.</p>
+                <p>Основан през 1083 г., той е вторият по големина манастир в страната и съчетава българска, византийска и грузинска културна традиция.</p>
+                <a href="place2.html" class="btn">Научете повече</a>
+            </div>
+        </div>
+        <!-- Забележителност 3 -->
+        <div class="content-wrapper">
+            <div class="image-container">
+                <a href="place3.html">
+                <img src="https://portal12.bg/images/2/1cf0ef5a6050e315b1577ec7dc671b11/Belintash-zalez-17074.jpg" alt="Белинташ">
+                </a>
+            </div>
+            <div class="text-container">
+                <h3>Белинташ</h3>
+                <p>Белинташ е внушително скално плато, разположено високо в Родопите, недалеч от Асеновград.</p>
+                <p>То е едно от най-известните тракийски светилища в България и е свързано с множество хипотези и легенди.</p>
+                <a href="place3.html" class="btn">Научете повече</a>
+            </div>
+        </div>
+        <!-- Забележителност 4 (Нова) -->
+        <div class="content-wrapper">
+            <div class="image-container">
+                <a href="place4.html">
+                <img src="https://www.visitplovdiv.com//sites/default/files/AncienTheatreinPlovdiv.jpg" alt="Античен театър Пловдив">
+                </a>
+            </div>
+            <div class="text-container">
+                <h3>Античен театър в Пловдив</h3>
+                <p>Античният театър в Пловдив е един от най-добре запазените антични театри в света.</p>
+                <p>Построен през II век сл. Хр., театърът е разположен в южния склон на Джендем тепе и предлага невероятна гледка.</p>
+                <a href="place4.html" class="btn">Научете повече</a>
+            </div>
+        </div>
+        <!-- Забележителност 5 (Нова) -->
+        <div class="content-wrapper">
+            <div class="image-container">
+                <a href="place5.html">
+                <img src="https://hoteloldtimes.com/wp-content/uploads/2017/06/as-3-1024x768.jpg" alt="Асенова крепост">
+                </a>
+            </div>
+            <div class="text-container">
+                <h3>Асенова крепост</h3>
+                <p>Асеновата крепост е средновековна крепост в Родопите, разположена на скалист хълм над Асеновград.</p>
+                <p>Крепостта датира от времето на траките, но е значително разширена през XII-XIII век.</p>
+                <a href="place5.html" class="btn">Научете повече</a>
+            </div>
+        </div>
+    </div>
+</section>
+    <!-- Секция За нас -->
+    <section class="section" id="about">
+        <div class="container">
+            <div class="section-title">
+                <h2>За нас</h2>
+                <p>Нашата мисия и визия</p>
+            </div>
+            <div class="content-wrapper">
+                <div class="image-container">
+                    <img src="images/IMG_4908.jpeg" alt="Екип на работа">
+                </div>
+                <div class="text-container">
+                    <h3>Нашият екип</h3>
+                    <p>Максим Колев</p>
+                    <p>Симеон Банев</p>
+                    <p>Даниел Митев</p>
+                    
+                    <a href="about.html" class="btn">Научете повече</a>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-- Секция Контакти -->
+    <section class="section" id="contact">
+        <div class="container">
+            <div class="section-title">
+                <h2>Контакти</h2>
+                <p>Свържете се с нас за повече информация</p>
+            </div>
+            <div class="content-wrapper">
+                <div class="image-container">
+                    <img src="https://novavarna.net/wp-content/uploads/2024/08/far_morska_gara.jpg" alt="Контактна информация">
+                </div>
+                <div class="text-container">
+                    <h3>Свържете се с нас</h3>
+                    <p>Имате въпроси или искате веднага да тръгнете да обикаляте България? Не се колебайте да се свържете с нашия екип.</p>
+                    <p>Ние винаги се радваме да обсъдим нови маршрути и да намерим най-добрите места за вашата екскурзия.</p>
+                    <div class="contact-info">
+                        <p>📍 Варна, България</p>
+                        <p>📞 +359 888 13 33 37</p>
+                        <p>✉️ info@plovidTravel.bg</p>
+                    </div>
+                    <a href="#home" class="btn">Върнете се в началото</a>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-- Футър -->
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-logo">Пловдив<span>Травел</span></div>
+                <p>Развеждаме ви из света без пари</p>
+                <div class="footer-nav">
+                    |<a href="MainPage.html#home">Начало</a> |
+                    <li class="dropdown">
+                    <a href="#sights" class="dropdown-toggle">Забележителности</a>
+                    <ul class="dropdown-menu">
+                        <li><a href="place1.html">Караджов камък</a></li>
+                        <li><a href="place2.html">Бачковски манастир</a></li>
+                        <li><a href="place3.html">Белинташ</a></li>
+                        <li><a href="place4.html">Античен театър</a></li>
+                        <li><a href="place5.html">Асенова крепост</a></li>
+                    </ul>
+                </li> |
+                <a href="reserve.html">Резервации</a> |
+                    <a href="about.html">За нас</a> |
+                </div>
+                <div class="copyright">
+                    &copy; 2025 ПловдивТравел. Всички права запазени.
+                </div>
+            </div>
+        </div>
+    </footer>
+    <script src="theme.js"></script>
+</body>
+</html>
